@@ -1,0 +1,183 @@
+[
+  {
+    "vin": "1C6SRFU9XMN684792",
+    "year": 2021,
+    "make": "Ram",
+    "model": "1500",
+    "trim": "TRX",
+    "miles": 70788,
+    "price": 68294,
+    "body": "Truck",
+    "dealer": "Korf Chrysler Dodge Jeep RAM",
+    "city": "Sterling",
+    "state": "CO",
+    "lat": 40.625,
+    "lon": -103.207,
+    "url": "",
+    "photo": "https://vehicle-images.dealerinspire.com/c713-110008668/1C6SRFU9XMN684792/3c26703b2180ece359256eec592c2c23.jpg",
+    "gallery": [
+      "https://vehicle-images.dealerinspire.com/c713-110008668/1C6SRFU9XMN684792/3c26703b2180ece359256eec592c2c23.jpg",
+      "https://vehicle-images.dealerinspire.com/e6bc-110008668/1C6SRFU9XMN684792/7a4191e9c70f32958e306cfe82d7cbd2.jpg",
+      "https://vehicle-images.dealerinspire.com/f15e-110008668/1C6SRFU9XMN684792/d998584ad751a28762d418f24bbebfee.jpg"
+    ],
+    "drivetrain": "4WD",
+    "transmission": "8-speed automatic",
+    "engine": "V8 6.2L Supercharged",
+    "exteriorColor": "Flame Red Clearcoat",
+    "history": {
+      "oneOwner": false,
+      "salvageOrTotalLoss": false,
+      "regularMaintenance": false
+    },
+    "updated_at": "2025-08-30T06:35:47.215Z"
+  },
+  {
+    "vin": "3C4NJDBN4PT521724",
+    "year": 2023,
+    "make": "Jeep",
+    "model": "Compass",
+    "trim": "Altitude",
+    "miles": 33979,
+    "price": 25040,
+    "body": "SUV",
+    "dealer": "Korf Chrysler Dodge Jeep RAM",
+    "city": "Sterling",
+    "state": "CO",
+    "lat": 40.625,
+    "lon": -103.207,
+    "url": "",
+    "photo": "https://vehicle-images.dealerinspire.com/527b-110008668/3C4NJDBN4PT521724/682b6ef0e683550ed998136ae49ddd46.jpg",
+    "gallery": [
+      "https://vehicle-images.dealerinspire.com/527b-110008668/3C4NJDBN4PT521724/682b6ef0e683550ed998136ae49ddd46.jpg"
+    ],
+    "drivetrain": "4WD",
+    "transmission": "8-speed automatic",
+    "engine": "2.0L I4",
+    "history": {
+      "oneOwner": true,
+      "accidents": 0,
+      "salvageOrTotalLoss": false,
+      "regularMaintenance": true
+    },
+    "updated_at": "2025-08-30T06:35:47.216Z"
+  },
+  {
+    "vin": "1C6SRFFT0LN366462",
+    "year": 2020,
+    "make": "Ram",
+    "model": "1500",
+    "trim": "Big Horn",
+    "miles": 128166,
+    "price": 27989,
+    "body": "Truck",
+    "dealer": "Korf Chrysler Dodge Jeep RAM",
+    "city": "Sterling",
+    "state": "CO",
+    "lat": 40.625,
+    "lon": -103.207,
+    "url": "",
+    "photo": "https://vehicle-images.dealerinspire.com/ebd5-110008668/1C6SRFFT0LN366462/e85e7eae9088c30b38d76fd97d24cbf2.jpg",
+    "gallery": [
+      "https://vehicle-images.dealerinspire.com/ebd5-110008668/1C6SRFFT0LN366462/e85e7eae9088c30b38d76fd97d24cbf2.jpg"
+    ],
+    "drivetrain": "4WD",
+    "transmission": "Automatic",
+    "engine": "5.7L V8",
+    "history": {
+      "oneOwner": true,
+      "salvageOrTotalLoss": false,
+      "regularMaintenance": false
+    },
+    "updated_at": "2025-08-30T06:35:47.216Z"
+  },
+  {
+    "vin": "1C4RDJDG7FC745988",
+    "year": 2015,
+    "make": "Dodge",
+    "model": "Durango",
+    "trim": "Limited",
+    "miles": 151000,
+    "price": 11555,
+    "body": "SUV",
+    "dealer": "Korf Chrysler Dodge Jeep RAM",
+    "city": "Sterling",
+    "state": "CO",
+    "lat": 40.625,
+    "lon": -103.207,
+    "url": "",
+    "photo": "https://vehicle-images.dealerinspire.com/170c-110008668/1C4RDJDG7FC745988/f280630a7dc29a2f97cbc15950537dfe.jpg",
+    "gallery": [
+      "https://vehicle-images.dealerinspire.com/170c-110008668/1C4RDJDG7FC745988/f280630a7dc29a2f97cbc15950537dfe.jpg"
+    ],
+    "drivetrain": "AWD",
+    "transmission": "Automatic",
+    "engine": "3.6L V6",
+    "history": {
+      "oneOwner": false,
+      "accidents": 0,
+      "salvageOrTotalLoss": false,
+      "regularMaintenance": false
+    },
+    "updated_at": "2025-08-30T06:35:47.216Z"
+  },
+  {
+    "vin": "KNDJ23AU3P7888732",
+    "year": 2023,
+    "make": "Kia",
+    "model": "Soul",
+    "trim": "LX",
+    "miles": 50694,
+    "price": 17999,
+    "body": "Car",
+    "dealer": "Korf Chrysler Dodge Jeep RAM",
+    "city": "Sterling",
+    "state": "CO",
+    "lat": 40.625,
+    "lon": -103.207,
+    "url": "https://www.korfchryslerdodgejeepramsterling.com/inventory/used-2023-kia-soul-lx-fwd-hatchback-kndj23au3p7888732/",
+    "photo": "https://vehicle-images.dealerinspire.com/1a90-110008668/KNDJ23AU3P7888732/ad4eee44044c36359da5033a88aa4bdb.jpg",
+    "gallery": [
+      "https://vehicle-images.dealerinspire.com/1a90-110008668/KNDJ23AU3P7888732/ad4eee44044c36359da5033a88aa4bdb.jpg",
+      "https://vehicle-images.dealerinspire.com/46e5-110008668/KNDJ23AU3P7888732/afbafd5a2125f37e3aabe6a55389a307.jpg",
+      "https://vehicle-images.dealerinspire.com/70c5-110008668/KNDJ23AU3P7888732/681567f600b72192aa81ba2ac9174129.jpg"
+    ],
+    "drivetrain": "FWD",
+    "transmission": "Automatic",
+    "engine": "2.0L I4",
+    "history": {
+      "oneOwner": false,
+      "salvageOrTotalLoss": false,
+      "regularMaintenance": false
+    },
+    "updated_at": "2025-08-30T06:35:47.217Z"
+  },
+  {
+    "vin": "1C4RJKAG3P8884717",
+    "year": 2023,
+    "make": "Jeep",
+    "model": "Grand Cherokee L",
+    "trim": "Altitude",
+    "miles": 57705,
+    "price": 30934,
+    "body": "SUV",
+    "dealer": "Korf Chrysler Dodge Jeep RAM",
+    "city": "Sterling",
+    "state": "CO",
+    "lat": 40.625,
+    "lon": -103.207,
+    "url": "https://www.korfchryslerdodgejeepramsterling.com/inventory/used-2023-jeep-grand-cherokee-l-altitude-4wd-suv-1c4rjkag3p8884717/",
+    "photo": "https://vehicle-images.dealerinspire.com/b129-110008668/1C4RJKAG3P8884717/10d17dbaa149c23c219f188e08a32df9.jpg",
+    "gallery": [
+      "https://vehicle-images.dealerinspire.com/b129-110008668/1C4RJKAG3P8884717/10d17dbaa149c23c219f188e08a32df9.jpg"
+    ],
+    "drivetrain": "4WD",
+    "transmission": "Automatic",
+    "engine": "3.6L V6",
+    "history": {
+      "oneOwner": true,
+      "accidents": 0,
+      "salvageOrTotalLoss": false
+    },
+    "updated_at": "2025-08-30T06:35:47.217Z"
+  }
+]
